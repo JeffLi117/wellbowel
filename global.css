@@ -1,0 +1,34 @@
+/* Google Fonts Import */
+@import url('https://fonts.googleapis.com/css2?family=Chocolate+Classical+Sans:wght@300;400;500;600;700&family=Fascinate+Inline:ital@0;1&display=swap');
+
+/* Global font variables */
+:root {
+  --font-fascinate: 'Fascinate Inline', cursive;
+  --font-fascinate-italic: 'Fascinate Inline', cursive;
+  --font-chocolate: 'Chocolate Classical Sans', sans-serif;
+}
+
+/* Apply fonts globally */
+body {
+  font-family: var(--font-chocolate), -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', sans-serif;
+}
+
+/* Make Chocolate Classical Sans the default for all text elements */
+* {
+  font-family: var(--font-chocolate);
+}
+
+/* Ensure headings can still use Fascinate Inline when explicitly set */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-chocolate);
+}
+
+/* Fascinate Inline for specific elements */
+.font-fascinate {
+  font-family: var(--font-fascinate);
+}
+
+/* Chocolate Classical Sans for base text */
+.font-chocolate {
+  font-family: var(--font-chocolate);
+}

@@ -1,50 +1,130 @@
-# Welcome to your Expo app 👋
+# WellBowel - Digestive Health App 🏥
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A modern, cross-platform digestive health application built with React Native and Expo, featuring a beautiful warm theme inspired by modern design principles.
 
-## Get started
+## 🎨 **Styling System**
 
-1. Install dependencies
+WellBowel uses a **custom styling system** that provides:
+- **Tailwind-like convenience** with utility classes
+- **React Native StyleSheet performance** and reliability
+- **Universal compatibility** across web, iOS, and Android
+- **No external dependencies** or configuration headaches
 
+### **Key Features**
+- Warm, inviting color palette
+- Comprehensive utility system (`commonStyles.p4`, `commonStyles.textXl`, etc.)
+- Pre-built component styles (`commonStyles.button`, `commonStyles.card`)
+- Responsive design helpers
+- Type-safe styling with TypeScript
+
+📖 **See [STYLING_GUIDE.md](./STYLING_GUIDE.md) for complete documentation**
+
+## 🚀 **Getting Started**
+
+1. **Install dependencies**
    ```bash
    npm install
    ```
 
-2. Start the app
-
+2. **Start the development server**
    ```bash
    npx expo start
    ```
 
-In the output, you'll find options to open the app in a
+3. **Choose your platform**
+   - Press `w` for web development
+   - Press `i` for iOS simulator
+   - Press `a` for Android emulator
+   - Scan QR code with Expo Go app
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## 📱 **Platform Support**
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+- **Web** - Full responsive web app
+- **iOS** - Native iOS app
+- **Android** - Native Android app
+- **Cross-platform** - Single codebase, multiple platforms
 
-## Get a fresh project
+## 🏗️ **Project Structure**
 
-When you're ready, run:
+```
+wellbowel/
+├── app/                    # Expo Router app directory
+│   ├── (tabs)/           # Tab-based navigation
+│   ├── _layout.tsx       # Root layout
+│   └── auth.tsx          # Authentication screen
+├── components/            # Reusable UI components
+│   ├── FriendlyLanding.tsx  # Landing page
+│   └── ...               # Other components
+├── constants/             # App constants and themes
+│   ├── Colors.ts         # Color palette
+│   └── Styles.ts         # Styling system
+├── hooks/                 # Custom React hooks
+├── assets/                # Images, fonts, and static files
+└── amplify/               # AWS Amplify backend
+```
+
+## 🎯 **Key Components**
+
+### **FriendlyLanding**
+The main landing page featuring:
+- Hero section with call-to-action buttons
+- Feature cards highlighting app benefits
+- Warm, inviting design aesthetic
+- Responsive layout for all screen sizes
+
+### **Styling System**
+Located in `constants/Styles.ts`:
+- Utility classes for common styling needs
+- Pre-built component styles
+- Responsive design helpers
+- Theme-aware color system
+
+## 🌐 **Web Development**
+
+For web development, the app automatically detects the platform and renders appropriately. The styling system works seamlessly across all platforms.
+
+## 🔧 **Development Commands**
 
 ```bash
+# Start development server
+npm start
+
+# Start web development
+npm run web
+
+# Start iOS development
+npm run ios
+
+# Start Android development
+npm run android
+
+# Lint code
+npm run lint
+
+# Reset project (creates clean app directory)
 npm run reset-project
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+## 📚 **Learn More**
 
-## Learn more
+- [Expo Documentation](https://docs.expo.dev/)
+- [React Native Documentation](https://reactnative.dev/)
+- [Expo Router](https://docs.expo.dev/router/introduction/)
+- [AWS Amplify](https://docs.amplify.aws/)
 
-To learn more about developing your project with Expo, look at the following resources:
+## 🤝 **Contributing**
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+This project uses a custom styling system designed for maximum compatibility and performance. When adding new components:
 
-## Join the community
+1. Use the existing utility system first
+2. Add new utilities to `constants/Styles.ts` when needed
+3. Follow the established patterns in existing components
+4. Maintain the warm theme aesthetic
 
-Join our community of developers creating universal apps.
+## 📄 **License**
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+This project is part of the WellBowel digestive health application.
+
+---
+
+**Built with ❤️ using React Native, Expo, and a custom styling system**

@@ -25,6 +25,9 @@ export default function TabLayout() {
           },
           default: {},
         }),
+        // Hide tabs on web since only web users see the landing page
+        tabBarShowLabel: Platform.OS === 'web' ? false : true,
+        tabBarStyle: Platform.OS === 'web' ? { display: 'none' } : undefined,
       }}>
       <Tabs.Screen
         name="index"
